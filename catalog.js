@@ -735,6 +735,150 @@ const album = {
       "category": "成长记录",
       "source": "https://emogram.sankei.com/119678/photo/119684",
       "credit": "市川市动植物园 / emogram"
+    },
+    {
+      "title": "拖着布偶走过地面",
+      "file": "originals/p94.png",
+      "thumb": "thumbs/p94.webp",
+      "category": "和布偶一起",
+      "source": "https://www.jprime.jp/articles/photo/45197",
+      "credit": "《週刊女性PRIME》读者供图"
+    },
+    {
+      "title": "依偎在同伴怀里",
+      "file": "originals/p95.png",
+      "thumb": "thumbs/p95.webp",
+      "category": "和同伴一起",
+      "source": "https://www.jprime.jp/articles/photo/45197",
+      "credit": "《週刊女性PRIME》读者供图"
+    },
+    {
+      "title": "攀上岩壁旁的铁链",
+      "file": "originals/p96.png",
+      "thumb": "thumbs/p96.webp",
+      "category": "玩耍与觅食",
+      "source": "https://www.jprime.jp/articles/photo/45197",
+      "credit": "《週刊女性PRIME》读者供图"
+    },
+    {
+      "title": "坐在布偶身后",
+      "file": "originals/p97.png",
+      "thumb": "thumbs/p97.webp",
+      "category": "和布偶一起",
+      "source": "https://www.jprime.jp/articles/photo/45197",
+      "credit": "《週刊女性PRIME》读者供图"
+    },
+    {
+      "title": "在台阶边回头",
+      "file": "originals/p98.png",
+      "thumb": "thumbs/p98.webp",
+      "category": "成长记录",
+      "source": "https://www.jprime.jp/articles/photo/45197",
+      "credit": "《週刊女性PRIME》读者供图"
+    },
+    {
+      "title": "抱着布偶睡着了",
+      "file": "originals/p99.png",
+      "thumb": "thumbs/p99.webp",
+      "category": "和布偶一起",
+      "source": "https://www.jprime.jp/articles/photo/45197",
+      "credit": "《週刊女性PRIME》读者供图"
+    },
+    {
+      "title": "抱住饲养员的裤腿",
+      "file": "originals/p100.png",
+      "thumb": "thumbs/p100.webp",
+      "category": "跟着饲养员",
+      "source": "https://www.jprime.jp/articles/photo/45197",
+      "credit": "《週刊女性PRIME》读者供图"
+    },
+    {
+      "title": "抓着铁链回头",
+      "file": "originals/p101.jpg",
+      "thumb": "thumbs/p101.webp",
+      "category": "玩耍与觅食",
+      "source": "https://kazu-photo.com/archives/13771",
+      "credit": "αのEVFが見せる世界"
+    },
+    {
+      "title": "在墙边和同伴贴坐",
+      "file": "originals/p102.jpg",
+      "thumb": "thumbs/p102.webp",
+      "category": "和同伴一起",
+      "source": "https://kazu-photo.com/archives/13771",
+      "credit": "αのEVFが見せる世界"
+    },
+    {
+      "title": "坐在布偶旁望向左边",
+      "file": "originals/p103.jpg",
+      "thumb": "thumbs/p103.webp",
+      "category": "和布偶一起",
+      "source": "https://kazu-photo.com/archives/13771",
+      "credit": "αのEVFが見せる世界"
+    },
+    {
+      "title": "侧躺在布偶身上",
+      "file": "originals/p104.jpg",
+      "thumb": "thumbs/p104.webp",
+      "category": "和布偶一起",
+      "source": "https://kazu-photo.com/archives/13771",
+      "credit": "αのEVFが見せる世界"
+    },
+    {
+      "title": "一只手搭在布偶脸上",
+      "file": "originals/p105.jpg",
+      "thumb": "thumbs/p105.webp",
+      "category": "和布偶一起",
+      "source": "https://kazu-photo.com/archives/13771",
+      "credit": "αのEVFが見せる世界"
+    },
+    {
+      "title": "抓着门把手等饲养员",
+      "file": "originals/p106.png",
+      "thumb": "thumbs/p106.webp",
+      "category": "跟着饲养员",
+      "source": "https://note.com/gackeynet/n/n14107f46ef90",
+      "credit": "gackey / note"
+    },
+    {
+      "title": "坐在岩壁脚下陪着布偶",
+      "file": "originals/p107.jpg",
+      "thumb": "thumbs/p107.webp",
+      "category": "和布偶一起",
+      "source": "https://zekkeigogo.com/ichikawa-zoo.html",
+      "credit": "《絶景に行こう!!》"
+    },
+    {
+      "title": "和成年猴一起坐在岩台边",
+      "file": "originals/p108.jpg",
+      "thumb": "thumbs/p108.webp",
+      "category": "和同伴一起",
+      "source": "https://zekkeigogo.com/ichikawa-zoo.html",
+      "credit": "《絶景に行こう!!》"
+    },
+    {
+      "title": "在洞口外坐上布偶",
+      "file": "originals/p109.jpg",
+      "thumb": "thumbs/p109.webp",
+      "category": "和布偶一起",
+      "source": "https://zekkeigogo.com/ichikawa-zoo.html",
+      "credit": "《絶景に行こう!!》"
+    },
+    {
+      "title": "站在洞口看向布偶",
+      "file": "originals/p110.jpg",
+      "thumb": "thumbs/p110.webp",
+      "category": "和布偶一起",
+      "source": "https://zekkeigogo.com/ichikawa-zoo.html",
+      "credit": "《絶景に行こう!!》"
+    },
+    {
+      "title": "带着布偶来到岩坡",
+      "file": "originals/p111.jpg",
+      "thumb": "thumbs/p111.webp",
+      "category": "和布偶一起",
+      "source": "https://zekkeigogo.com/ichikawa-zoo.html",
+      "credit": "《絶景に行こう!!》"
     }
   ],
   "videos": [

@@ -195,6 +195,14 @@ h2 { font-size: clamp(2rem, 4vw, 3.35rem); }
 .credits { margin-top: 20px; font-size: .8125rem; color: var(--muted); }
 .credits a { color: var(--accent); }
 .moments { background: #eddfcf; border-block: 1px solid var(--line); }
+.film-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr)); gap: 12px; margin-bottom: 25px; }
+.film-links a {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 12px;
+  border: 1px solid var(--line); border-radius: 5px; background: var(--paper); padding: 11px 14px; text-decoration: none;
+}
+.film-links a::after { content: "↗"; grid-column: 2; grid-row: 1 / span 2; color: var(--accent); }
+.film-links a:hover strong { text-decoration: underline; text-underline-offset: .25em; }
+.film-links span { grid-column: 1; color: var(--muted); font-size: .8125rem; }
 .film-list { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 25px; }
 .film-list a { text-decoration: none; font-weight: 600; }
 .film-list .picture { aspect-ratio: 16 / 9; background: var(--dark); margin-bottom: 7px; }
