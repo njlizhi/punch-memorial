@@ -527,6 +527,214 @@ const album = {
       "category": "和同伴一起",
       "source": "https://emogram.sankei.com/124908",
       "credit": "市川市动植物园 / emogram"
+    },
+    {
+      "title": "幼年 Punch 的侧脸",
+      "file": "originals/p67.jpg",
+      "thumb": "thumbs/p67.webp",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/124889/photo/124892",
+      "credit": "市川市动植物园 / emogram"
+    },
+    {
+      "title": "坐在树枝上向远处看",
+      "file": "originals/p69.jpg",
+      "thumb": "thumbs/p69.webp",
+      "category": "玩耍与觅食",
+      "source": "https://emogram.sankei.com/110448/photo/110453",
+      "credit": "市川市动植物园 / emogram"
+    },
+    {
+      "title": "扶着吊桶边缘坐稳",
+      "file": "originals/p70.jpg",
+      "thumb": "thumbs/p70.webp",
+      "category": "玩耍与觅食",
+      "source": "https://emogram.sankei.com/121655/photo/121761",
+      "credit": "市川市动植物园 / emogram"
+    },
+    {
+      "title": "和同伴一起玩吊桶",
+      "file": "originals/p71.jpg",
+      "thumb": "thumbs/p71.webp",
+      "category": "和同伴一起",
+      "source": "https://emogram.sankei.com/121655/photo/121758",
+      "credit": "市川市动植物园 / emogram"
+    },
+    {
+      "title": "和小猴们在地上玩成一团",
+      "file": "originals/p72.jpg",
+      "thumb": "thumbs/p72.webp",
+      "category": "和同伴一起",
+      "source": "https://emogram.sankei.com/114284/photo/114299",
+      "credit": "市川市动植物园 / emogram"
+    },
+    {
+      "title": "逆光中靠着同伴",
+      "file": "originals/p73.jpg",
+      "thumb": "thumbs/p73.webp",
+      "category": "和同伴一起",
+      "source": "https://emogram.sankei.com/119678/photo/119683",
+      "credit": "市川市动植物园 / emogram"
+    },
+    {
+      "title": "在猴山遮阳棚上和同伴玩耍",
+      "file": "originals/p74.jpg",
+      "thumb": "thumbs/p74.webp",
+      "category": "和同伴一起",
+      "source": "https://emogram.sankei.com/122116/photo/122124",
+      "credit": "市川市动植物园 / emogram"
+    },
+    {
+      "title": "和同伴站在岩石与铁链之间",
+      "file": "originals/p75.jpg",
+      "thumb": "thumbs/p75.webp",
+      "category": "和同伴一起",
+      "source": "https://emogram.sankei.com/110883/photo/114168",
+      "credit": "ゆんち / emogram"
+    },
+    {
+      "title": "刚被救助的 Punch 裹在白毛巾里",
+      "file": "originals/p76.jpg",
+      "thumb": "thumbs/p76.webp",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/123126/photo/123132",
+      "credit": "市川市官方频道 / emogram"
+    },
+    {
+      "title": "幼年 Punch 在饲养员怀里抬头",
+      "file": "originals/p77.jpg",
+      "thumb": "thumbs/p77.webp",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/102453/photo/102456",
+      "credit": "市川市官方频道 / emogram"
+    },
+    {
+      "title": "踩着椅子，伸手抓枝条",
+      "file": "originals/p78.jpg",
+      "thumb": "thumbs/p78.webp",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/102453/photo/102455",
+      "credit": "市川市官方频道 / emogram"
+    },
+    {
+      "title": "小时候握着一片叶子",
+      "file": "originals/p79.jpg",
+      "thumb": "thumbs/p79.webp",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/99738/photo/99742",
+      "credit": "市川市官方频道 / emogram"
+    },
+    {
+      "title": "贴着橘色布偶回头看",
+      "file": "originals/p80.jpg",
+      "thumb": "thumbs/p80.webp",
+      "category": "和布偶一起",
+      "source": "https://emogram.sankei.com/123126/photo/123134",
+      "credit": "市川市官方频道 / emogram"
+    },
+    {
+      "title": "向前牵起布偶的手",
+      "file": "originals/p81.jpg",
+      "thumb": "thumbs/p81.webp",
+      "category": "和布偶一起",
+      "source": "https://emogram.sankei.com/123126/photo/123135",
+      "credit": "市川市官方频道 / emogram"
+    },
+    {
+      "title": "扶着布偶抬起身子",
+      "file": "originals/p82.jpg",
+      "thumb": "thumbs/p82.webp",
+      "category": "和布偶一起",
+      "source": "https://emogram.sankei.com/92601/photo/99105",
+      "credit": "ゆんち / emogram"
+    },
+    {
+      "title": "独自坐在岩壁脚下",
+      "file": "originals/p83.jpg",
+      "thumb": "thumbs/p83.webp",
+      "category": "玩耍与觅食",
+      "source": "https://emogram.sankei.com/104031/photo/104034",
+      "credit": "ゆんち / emogram"
+    },
+    {
+      "title": "坐在岩石上，把食物送到嘴边",
+      "file": "originals/p84.jpg",
+      "thumb": "thumbs/p84.webp",
+      "category": "玩耍与觅食",
+      "source": "https://emogram.sankei.com/104031/photo/104037",
+      "credit": "ゆんち / emogram"
+    },
+    {
+      "title": "隔着岩石和同伴对望",
+      "file": "originals/p85.jpg",
+      "thumb": "thumbs/p85.webp",
+      "category": "和同伴一起",
+      "source": "https://emogram.sankei.com/104031/photo/104032",
+      "credit": "ゆんち / emogram"
+    },
+    {
+      "title": "坐在枝条旁和同伴相处",
+      "file": "originals/p86.jpg",
+      "thumb": "thumbs/p86.webp",
+      "category": "和同伴一起",
+      "source": "https://emogram.sankei.com/104718/photo/104726",
+      "credit": "ゆんち / emogram"
+    },
+    {
+      "title": "坐在猴群中间",
+      "file": "originals/p87.jpg",
+      "thumb": "thumbs/p87.webp",
+      "category": "和同伴一起",
+      "source": "https://emogram.sankei.com/123126/photo/123129",
+      "credit": "市川市官方频道 / emogram"
+    },
+    {
+      "title": "站在树枝旁回头看",
+      "file": "originals/p88.jpg",
+      "thumb": "thumbs/p88.webp",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/109803/photo/109804",
+      "credit": "市川市动植物园 / emogram"
+    },
+    {
+      "title": "站在木桩前望向镜头",
+      "file": "originals/p89.jpg",
+      "thumb": "thumbs/p89.webp",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/109803/photo/109805",
+      "credit": "市川市动植物园 / emogram"
+    },
+    {
+      "title": "仰躺着和同伴玩耍",
+      "file": "originals/p90.jpg",
+      "thumb": "thumbs/p90.webp",
+      "category": "和同伴一起",
+      "source": "https://emogram.sankei.com/109803/photo/109807",
+      "credit": "市川市动植物园 / emogram"
+    },
+    {
+      "title": "坐在同伴身边，举着小枝条",
+      "file": "originals/p91.jpg",
+      "thumb": "thumbs/p91.webp",
+      "category": "和同伴一起",
+      "source": "https://emogram.sankei.com/109918/photo/109930",
+      "credit": "市川市动植物园 / emogram"
+    },
+    {
+      "title": "迎着阳光走过遮阳棚",
+      "file": "originals/p92.jpg",
+      "thumb": "thumbs/p92.webp",
+      "category": "玩耍与觅食",
+      "source": "https://emogram.sankei.com/119678/photo/119685",
+      "credit": "市川市动植物园 / emogram"
+    },
+    {
+      "title": "逆光里的正脸",
+      "file": "originals/p93.jpg",
+      "thumb": "thumbs/p93.webp",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/119678/photo/119684",
+      "credit": "市川市动植物园 / emogram"
     }
   ],
   "videos": [
