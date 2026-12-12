@@ -431,6 +431,70 @@ const album = {
       "category": "和同伴一起",
       "source": "https://emogram.sankei.com/74082",
       "credit": "产经新闻 / emogram"
+    },
+    {
+      "title": "出生第二天的第一张照片",
+      "file": "originals/p55.jpg",
+      "thumb": "originals/p55.jpg",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/102453",
+      "credit": "市川市官方频道 / emogram"
+    },
+    {
+      "title": "在布偶怀里安睡",
+      "file": "originals/p56.jpg",
+      "thumb": "originals/p56.jpg",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/102453",
+      "credit": "市川市官方频道 / emogram"
+    },
+    {
+      "title": "跟着饲养员到户外",
+      "file": "originals/p57.jpg",
+      "thumb": "originals/p57.jpg",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/123126",
+      "credit": "市川市官方频道 / emogram"
+    },
+    {
+      "title": "带着布偶，和猴群一起吃饭",
+      "file": "originals/p58.jpg",
+      "thumb": "originals/p58.jpg",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/123126",
+      "credit": "市川市官方频道 / emogram"
+    },
+    {
+      "title": "在链梯上试着迈步",
+      "file": "originals/p59.jpg",
+      "thumb": "originals/p59.jpg",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/102951",
+      "credit": "ゆんち / emogram"
+    },
+    {
+      "title": "一岁生日那天",
+      "file": "originals/p60.jpg",
+      "thumb": "originals/p60.jpg",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/102951",
+      "credit": "市川市动植物园 / emogram"
+    },
+    {
+      "title": "和今年出生的小猴们在一起",
+      "file": "originals/p61.jpg",
+      "thumb": "originals/p61.jpg",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/107104",
+      "credit": "市川市动植物园 / emogram"
+    },
+    {
+      "title": "两个伙伴挤在一只桶里",
+      "file": "originals/p62.jpg",
+      "thumb": "originals/p62.jpg",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/122478",
+      "credit": "市川市动植物园 / emogram"
     }
   ],
   "videos": [

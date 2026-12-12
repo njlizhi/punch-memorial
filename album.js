@@ -115,9 +115,13 @@ for (const category of ["全部", ...categories]) {
 gallery.replaceChildren(...album.photos.map(makeTile));
 films.replaceChildren(...album.videos.map(makeTile));
 connect(document.querySelector("[data-cover]"), album.photos, 0);
+// Keep the viewer in timeline order even when the album is filtered.
+const storyPhotos = [...document.querySelectorAll(".timeline .picture")].map(link =>
+  album.photos.find(photo => photo.file === link.getAttribute("href"))
+).filter(Boolean);
 for (const link of document.querySelectorAll("[data-story-media]")) {
   const file = link.getAttribute("href");
-  const items = file.startsWith("videos/") ? album.videos : album.photos;
+  const items = file.startsWith("videos/") ? album.videos : storyPhotos;
   const index = items.findIndex(item => item.file === file);
   if (index >= 0) connect(link, items, index);
 }
