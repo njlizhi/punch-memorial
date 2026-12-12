@@ -10,13 +10,13 @@
   <meta property="og:description" content="看看他、他的橘色布偶，还有他和同伴在一起的日常。">
   <meta name="theme-color" content="#261b18">
   <link rel="icon" href="assets/portrait.webp" type="image/webp">
-  <link rel="stylesheet" href="styles.css?v=letters">
+  <link rel="stylesheet" href="styles.css?v=music-icon">
   <script src="catalog.js?v=letters" defer></script>
-  <script src="album.js?v=letters" defer></script>
+  <script src="album.js?v=music-icon" defer></script>
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main">跳到内容</a>
-  <header class="site-header" id="top">
+  <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="#top">再看看 <span lang="en">Punch</span></a>
       <nav aria-label="纪念相册章节">
@@ -25,8 +25,16 @@
         <a href="#photos">相册</a>
         <a href="#moments">视频</a>
       </nav>
+      <button type="button" class="music-toggle" data-music aria-label="播放音乐" hidden>
+        <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 9h4l5-4v14l-5-4H3z"/>
+          <path class="sound-on" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/>
+          <path class="sound-off" d="m16 10 5 5m0-5-5 5"/>
+        </svg>
+      </button>
     </div>
   </header>
+  <audio id="music" src="assets/dvox.mp3" autoplay loop></audio>
   <main id="main">
     <section class="hero" aria-labelledby="title">
       <div class="shell hero-layout">
@@ -323,15 +331,6 @@
     <p>谢谢你，Punch。</p>
     <a href="#top">回到开头</a>
   </footer>
-  <aside class="soundtrack" aria-label="背景音乐" hidden>
-    <div class="shell">
-      <a href="https://www.douyin.com/music/7444485770792012554" target="_blank" rel="noopener">
-        <span aria-hidden="true">♫</span> @Dvox · 抖音原声
-      </a>
-      <button type="button" data-music>播放音乐</button>
-    </div>
-    <audio id="music" src="assets/dvox.mp3" loop preload="none"></audio>
-  </aside>
   <dialog class="viewer" aria-labelledby="viewer-title">
     <div class="viewer-bar">
       <p id="viewer-title" aria-live="polite"></p>

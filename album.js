@@ -14,24 +14,21 @@ let position = 0;
 
 const music = document.querySelector("#music");
 const musicButton = document.querySelector("[data-music]");
-const preference = "punch-music";
 let musicEnabled = true;
-try {
-  musicEnabled = localStorage.getItem(preference) !== "off";
-} catch {
-  // The switch still works when the browser disallows storage.
-}
 music.volume = 0.28;
-document.querySelector(".soundtrack").hidden = false;
+musicButton.hidden = false;
 
 function updateMusicButton() {
   musicButton.toggleAttribute("data-playing", !music.paused);
-  musicButton.textContent = !music.paused ? "关闭音乐" : music.error ? "重试播放" : "播放音乐";
+  const label = !music.paused ? "关闭音乐" : music.error ? "重试播放" : "播放音乐";
+  musicButton.setAttribute("aria-label", label);
+  musicButton.title = label;
 }
 
 function syncMusic() {
   document.removeEventListener("click", retryMusic);
   if (!musicEnabled || document.hidden || stage.querySelector("video")) {
+    music.autoplay = false;
     music.pause();
   } else if (music.paused) {
     music.play().catch(error => {
@@ -45,16 +42,11 @@ function syncMusic() {
 }
 
 function retryMusic(event) {
-  if (!event.target.closest(".soundtrack, a[target='_blank'], video")) syncMusic();
+  if (!event.target.closest("[data-music], a[target='_blank'], video")) syncMusic();
 }
 
 musicButton.addEventListener("click", () => {
   musicEnabled = music.paused;
-  try {
-    localStorage.setItem(preference, musicEnabled ? "on" : "off");
-  } catch {
-    // Keep the preference for this visit only.
-  }
   if (music.error) music.load();
   syncMusic();
 });
