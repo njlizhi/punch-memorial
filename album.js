@@ -12,6 +12,56 @@ const closeButton = viewer.querySelector("[data-close]");
 let collection = album.photos;
 let position = 0;
 
+const music = document.querySelector("#music");
+const musicButton = document.querySelector("[data-music]");
+const preference = "punch-music";
+let musicEnabled = true;
+try {
+  musicEnabled = localStorage.getItem(preference) !== "off";
+} catch {
+  // The switch still works when the browser disallows storage.
+}
+music.volume = 0.28;
+document.querySelector(".soundtrack").hidden = false;
+
+function updateMusicButton() {
+  musicButton.toggleAttribute("data-playing", !music.paused);
+  musicButton.textContent = !music.paused ? "关闭音乐" : music.error ? "重试播放" : "播放音乐";
+}
+
+function syncMusic() {
+  document.removeEventListener("click", retryMusic);
+  if (!musicEnabled || document.hidden || stage.querySelector("video")) {
+    music.pause();
+  } else if (music.paused) {
+    music.play().catch(error => {
+      if (error.name === "NotAllowedError" && musicEnabled) {
+        document.addEventListener("click", retryMusic);
+      }
+      updateMusicButton();
+    });
+  }
+  updateMusicButton();
+}
+
+function retryMusic(event) {
+  if (!event.target.closest(".soundtrack, a[target='_blank'], video")) syncMusic();
+}
+
+musicButton.addEventListener("click", () => {
+  musicEnabled = music.paused;
+  try {
+    localStorage.setItem(preference, musicEnabled ? "on" : "off");
+  } catch {
+    // Keep the preference for this visit only.
+  }
+  if (music.error) music.load();
+  syncMusic();
+});
+for (const type of ["playing", "pause", "error"]) music.addEventListener(type, updateMusicButton);
+document.addEventListener("visibilitychange", syncMusic);
+syncMusic();
+
 function clearStage() {
   const video = stage.querySelector("video");
   if (video) {
@@ -56,6 +106,7 @@ function display(index) {
   stage.append(media);
   media.src = item.file;
   if (isVideo) {
+    syncMusic();
     // Browser autoplay settings may require a second tap on the native controls.
     media.play().catch(() => {});
   }
@@ -115,6 +166,8 @@ for (const category of ["全部", ...categories]) {
 gallery.replaceChildren(...album.photos.map(makeTile));
 films.replaceChildren(...album.videos.map(makeTile));
 connect(document.querySelector("[data-cover]"), album.photos, 0);
+const portrait = document.querySelector("[data-portrait]");
+connect(portrait, album.photos, album.photos.findIndex(photo => photo.file === portrait.getAttribute("href")));
 // Keep the viewer in timeline order even when the album is filtered.
 const storyPhotos = [...document.querySelectorAll(".timeline .picture")].map(link =>
   album.photos.find(photo => photo.file === link.getAttribute("href"))
@@ -128,7 +181,11 @@ for (const link of document.querySelectorAll("[data-story-media]")) {
 previous.addEventListener("click", () => display(position - 1));
 next.addEventListener("click", () => display(position + 1));
 closeButton.addEventListener("click", () => viewer.close());
-viewer.addEventListener("close", clearStage);
+viewer.addEventListener("close", () => {
+  const wasVideo = Boolean(stage.querySelector("video"));
+  clearStage();
+  if (wasVideo) syncMusic();
+});
 viewer.addEventListener("keydown", (event) => {
   if (event.target.closest("video")) return;
   if (event.key === "ArrowLeft" || event.key === "ArrowRight") {

@@ -495,6 +495,38 @@ const album = {
       "category": "成长记录",
       "source": "https://emogram.sankei.com/122478",
       "credit": "市川市动植物园 / emogram"
+    },
+    {
+      "title": "靠在橘色布偶上的小 Punch",
+      "file": "originals/p63.jpg",
+      "thumb": "originals/p63.jpg",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/123126",
+      "credit": "市川市官方频道 / emogram"
+    },
+    {
+      "title": "饲养员手中的奶瓶",
+      "file": "originals/p64.jpg",
+      "thumb": "originals/p64.jpg",
+      "category": "成长记录",
+      "source": "https://emogram.sankei.com/124931",
+      "credit": "市川市官方频道 / emogram"
+    },
+    {
+      "title": "坐在阳光下，手里还攥着布偶",
+      "file": "originals/p65.jpg",
+      "thumb": "originals/p65.jpg",
+      "category": "和布偶一起",
+      "source": "https://emogram.sankei.com/124931",
+      "credit": "ゆんち / emogram"
+    },
+    {
+      "title": "一起握着小树枝",
+      "file": "originals/p66.jpg",
+      "thumb": "originals/p66.jpg",
+      "category": "和同伴一起",
+      "source": "https://emogram.sankei.com/124908",
+      "credit": "市川市动植物园 / emogram"
     }
   ],
   "videos": [

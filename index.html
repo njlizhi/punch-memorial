@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>再看看 Punch</title>
-  <meta name="description" content="从饲养员怀里的小猴，到猴山上的伙伴。用市川市动植物园的记录、62 张照片与 13 段实拍，记住 Punch 的一生。">
+  <meta name="description" content="从饲养员怀里的小猴，到猴山上的伙伴。用市川市动植物园的记录、66 张照片与 13 段实拍，记住 Punch 的一生。">
   <meta property="og:type" content="website">
   <meta property="og:title" content="再看看 Punch">
   <meta property="og:description" content="看看他、他的橘色布偶，还有他和同伴在一起的日常。">
   <meta name="theme-color" content="#261b18">
   <link rel="icon" href="assets/portrait.webp" type="image/webp">
-  <link rel="stylesheet" href="styles.css?v=story2">
-  <script src="catalog.js?v=story2" defer></script>
-  <script src="album.js?v=story2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=letters">
+  <script src="catalog.js?v=letters" defer></script>
+  <script src="album.js?v=letters" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到内容</a>
@@ -21,6 +21,7 @@
       <a class="brand" href="#top">再看看 <span lang="en">Punch</span></a>
       <nav aria-label="纪念相册章节">
         <a href="#story">故事</a>
+        <a href="#letters">留言</a>
         <a href="#photos">相册</a>
         <a href="#moments">视频</a>
       </nav>
@@ -34,7 +35,7 @@
           <h1 id="title"><span>再看看</span><em lang="en">Punch</em></h1>
           <p class="intro">他坐在阳光里，布偶就在身旁。<br>想他的时候，我们就再看看他。</p>
           <div class="hero-links">
-            <a class="hero-action" href="#photos">翻开相册 · 62 张</a>
+            <a class="hero-action" href="#photos">翻开相册 · 66 张</a>
             <a class="video-action" href="#moments">看视频 · 13 段</a>
           </div>
           <a class="memorial-date" href="#story">读他的故事　<time datetime="2025-07-26">2025.07.26</time> — <time datetime="2026-12-11">2026.12.11</time></a>
@@ -268,6 +269,36 @@
         </article>
       </div>
     </section>
+    <section id="letters" class="letters" aria-labelledby="letters-title">
+      <div class="section shell letter-layout">
+        <div>
+          <h2 id="letters-title">写给 Punch 的话</h2>
+          <p class="letter-note">摘自园方的告别帖、读者留言和记者手记，译自日文。</p>
+          <a class="picture" data-portrait href="originals/p63.jpg" aria-label="放大照片：小时候的 Punch 靠在布偶身上">
+            <img loading="lazy" src="originals/p63.jpg" width="1920" height="1080" alt="小时候的 Punch 把头靠在橘色布偶上，抬眼望向镜头。">
+            <span class="picture-action" aria-hidden="true">放大照片</span>
+          </a>
+        </div>
+        <div class="letters-list">
+          <figure>
+            <blockquote>“谢谢你来到这个世界。”</blockquote>
+            <figcaption><a href="https://emogram.sankei.com/124931" target="_blank" rel="noopener">园方 X 帖子下的留言</a></figcaption>
+          </figure>
+          <figure>
+            <blockquote>“我一直以为，我们一定还会再见。”</blockquote>
+            <figcaption><a href="https://emogram.sankei.com/124908" target="_blank" rel="noopener">曾多次到猴山采访的记者 ゆんち</a></figcaption>
+          </figure>
+          <figure>
+            <blockquote>“Punch，能遇见你，我真的很幸福。你这一生过得太快了。我们还要再见哦。”</blockquote>
+            <figcaption><a href="https://emogram.sankei.com/124969" target="_blank" rel="noopener">园方 X 帖子下的留言</a></figcaption>
+          </figure>
+          <figure>
+            <blockquote>“Punch，你一直努力到了最后。现在，安心睡吧。”</blockquote>
+            <figcaption><a href="https://x.com/ichikawa_zoo/status/2131350697497251900" target="_blank" rel="noopener">市川市动植物园 · X 原帖</a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
     <section id="photos" class="section shell" aria-labelledby="photos-title">
       <div class="section-heading">
         <h2 id="photos-title">阳光下的日常</h2>
@@ -292,6 +323,15 @@
     <p>谢谢你，Punch。</p>
     <a href="#top">回到开头</a>
   </footer>
+  <aside class="soundtrack" aria-label="背景音乐" hidden>
+    <div class="shell">
+      <a href="https://www.douyin.com/music/7444485770792012554" target="_blank" rel="noopener">
+        <span aria-hidden="true">♫</span> @Dvox · 抖音原声
+      </a>
+      <button type="button" data-music>播放音乐</button>
+    </div>
+    <audio id="music" src="assets/dvox.mp3" loop preload="none"></audio>
+  </aside>
   <dialog class="viewer" aria-labelledby="viewer-title">
     <div class="viewer-bar">
       <p id="viewer-title" aria-live="polite"></p>
