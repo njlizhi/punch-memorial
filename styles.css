@@ -71,6 +71,36 @@ h2 { font-size: clamp(2rem, 4vw, 3.35rem); }
 .hero-links { display: flex; gap: 1.3rem; align-items: center; flex-wrap: wrap; margin-top: 25px; }
 .video-action, .section-heading a { display: inline-flex; min-height: 44px; align-items: center; }
 .section-heading a { color: var(--accent); }
+.short-film {
+  display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: center; gap: clamp(24px, 6vw, 88px);
+  border-bottom: 1px solid var(--line);
+}
+.short-film-copy h2 { max-width: 10em; }
+.short-film-copy p { max-width: 24em; margin-top: 14px; color: var(--muted); }
+.film-player { position: relative; }
+.short-film video {
+  display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 5px;
+  background: var(--dark);
+}
+.film-play {
+  position: absolute; left: 14px; bottom: 14px;
+  width: clamp(52px, 5vw, 64px); aspect-ratio: 1;
+  border: 1px solid var(--warm); border-radius: 50%; background: rgb(38 27 24 / .86);
+  color: var(--warm); cursor: pointer;
+}
+.film-play:hover { background: var(--dark); }
+.film-play::before {
+  content: ""; display: block; width: 19px; height: 23px; margin: auto;
+  background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); transform: translateX(2px);
+}
+.film-sources, .film-error { font-size: .875rem; color: var(--muted); }
+.film-sources { margin-top: 6px; }
+.film-sources summary { padding-block: 10px; min-height: 44px; cursor: pointer; }
+.film-sources ul { margin: 0 0 0 1.25rem; padding: 0; }
+.film-sources li { margin-bottom: 5px; }
+.film-sources a, .film-error a { color: var(--accent); }
+.film-error { margin-top: 10px; }
 .story { border-bottom: 1px solid var(--line); }
 .letters { color: var(--warm); background: var(--dark); }
 .letter-layout { display: grid; grid-template-columns: 45% 1fr; align-items: center; gap: clamp(40px, 7vw, 102px); }
@@ -226,6 +256,8 @@ body:has(.viewer[open]) { overflow: hidden; }
   .hero-links { margin-top: 16px; gap: 14px; font-size: .92rem; }
   .memorial-date { margin-top: 4px; }
   .hero-picture { aspect-ratio: 1.09; }
+  .short-film { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .short-film-copy p { margin-top: 8px; }
   .section-heading { margin-bottom: 16px; }
   .filters button { font-size: .85rem; padding-inline: 10px; }
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }

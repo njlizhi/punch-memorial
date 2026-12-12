@@ -10,9 +10,9 @@
   <meta property="og:description" content="看看他、他的橘色布偶，还有他和同伴在一起的日常。">
   <meta name="theme-color" content="#261b18">
   <link rel="icon" href="assets/portrait.webp" type="image/webp">
-  <link rel="stylesheet" href="styles.css?v=music-icon">
+  <link rel="stylesheet" href="styles.css?v=short-film">
   <script src="catalog.js?v=letters" defer></script>
-  <script src="album.js?v=music-icon" defer></script>
+  <script src="album.js?v=short-film" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">跳到内容</a>
@@ -44,7 +44,7 @@
           <p class="intro">他坐在阳光里，布偶就在身旁。<br>想他的时候，我们就再看看他。</p>
           <div class="hero-links">
             <a class="hero-action" href="#photos">翻开相册 · 66 张</a>
-            <a class="video-action" href="#moments">看视频 · 13 段</a>
+            <a class="video-action" href="#short-film">看纪念短片 · 1:00</a>
           </div>
           <a class="memorial-date" href="#story">读他的故事　<time datetime="2025-07-26">2025.07.26</time> — <time datetime="2026-12-11">2026.12.11</time></a>
         </div>
@@ -55,6 +55,30 @@
           </a>
           <figcaption><time datetime="2026-03-07">2026.03.07</time><a href="https://commons.wikimedia.org/wiki/File:Punch_the_Monkey_Ichikawa_City_Zoo_2026_2.png" target="_blank" rel="noopener">Daiei Onoguchi · 照片原页</a></figcaption>
         </figure>
+      </div>
+    </section>
+    <section id="short-film" class="section shell short-film" aria-labelledby="short-film-title">
+      <div class="short-film-copy">
+        <h2 id="short-film-title">再陪 <span lang="en">Punch</span> 一分钟</h2>
+        <p>抱着布偶走几步，挨着同伴坐一会儿，再去枝条间找几片叶子。</p>
+      </div>
+      <div class="short-film-media">
+        <div class="film-player">
+          <video id="memorial-film" src="videos/one-minute-with-punch.mp4" poster="assets/one-minute-with-punch.webp" controls playsinline preload="none" aria-labelledby="short-film-title">
+            <a href="videos/one-minute-with-punch.mp4">打开纪念短片 MP4</a>
+          </video>
+          <button class="film-play" type="button" aria-label="播放纪念短片" aria-controls="memorial-film" hidden></button>
+        </div>
+        <p class="film-error" hidden>短片加载失败。<a href="videos/one-minute-with-punch.mp4">直接打开 MP4</a></p>
+        <details class="film-sources">
+          <summary>影像出处</summary>
+          <ul>
+            <li><a href="https://www.theguardian.com/world/2026/feb/23/punch-monkey-japan-macaque-why-do-mother-animals-abandon-offspring" target="_blank" rel="noopener">市川市动植物园画面 · 《卫报》</a></li>
+            <li>产经新闻 / emogram · <a href="https://emogram.sankei.com/73192" target="_blank" rel="noopener">布偶</a>、<a href="https://emogram.sankei.com/73645" target="_blank" rel="noopener">攀爬</a>、<a href="https://emogram.sankei.com/74528" target="_blank" rel="noopener">吃叶子</a></li>
+            <li>VVale · <a href="https://static5.vvale.com.br/wp-content/uploads/2026/02/Punch-macaco-orfao-viraliza-nas-redes-por-amizade-com-pelucia-1.mp4" target="_blank" rel="noopener">理毛</a>、<a href="https://static5.vvale.com.br/wp-content/uploads/2026/02/Punch-macaco-orfao-viraliza-nas-redes-por-amizade-com-pelucia-3.mp4" target="_blank" rel="noopener">和同伴小坐</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Punch_the_Monkey_Ichikawa_City_Zoo_2026_2.png" target="_blank" rel="noopener">Daiei Onoguchi · 片尾照片</a></li>
+          </ul>
+        </details>
       </div>
     </section>
     <section id="story" class="section shell story" aria-labelledby="story-title">

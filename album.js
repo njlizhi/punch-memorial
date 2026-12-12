@@ -14,6 +14,8 @@ let position = 0;
 
 const music = document.querySelector("#music");
 const musicButton = document.querySelector("[data-music]");
+const memorialFilm = document.querySelector("#memorial-film");
+const filmPlay = document.querySelector(".film-play");
 let musicEnabled = true;
 music.volume = 0.28;
 musicButton.hidden = false;
@@ -27,7 +29,8 @@ function updateMusicButton() {
 
 function syncMusic() {
   document.removeEventListener("click", retryMusic);
-  if (!musicEnabled || document.hidden || stage.querySelector("video")) {
+  const filmPlaying = !memorialFilm.paused && !memorialFilm.ended;
+  if (!musicEnabled || document.hidden || filmPlaying || stage.querySelector("video")) {
     music.autoplay = false;
     music.pause();
   } else if (music.paused) {
@@ -51,6 +54,19 @@ musicButton.addEventListener("click", () => {
   syncMusic();
 });
 for (const type of ["playing", "pause", "error"]) music.addEventListener(type, updateMusicButton);
+memorialFilm.controls = false;
+filmPlay.hidden = false;
+filmPlay.addEventListener("click", () => {
+  filmPlay.hidden = true;
+  memorialFilm.controls = true;
+  memorialFilm.focus({ preventScroll: true });
+  memorialFilm.play().catch(syncMusic);
+});
+for (const type of ["play", "pause", "ended"]) memorialFilm.addEventListener(type, syncMusic);
+memorialFilm.addEventListener("error", () => {
+  document.querySelector(".film-error").hidden = false;
+  syncMusic();
+});
 document.addEventListener("visibilitychange", syncMusic);
 syncMusic();
 
@@ -109,6 +125,7 @@ function connect(link, items, index) {
   link.addEventListener("click", (event) => {
     if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
     event.preventDefault();
+    memorialFilm.pause();
     collection = items;
     viewer.showModal();
     display(index);
